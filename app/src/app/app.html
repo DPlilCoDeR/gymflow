@@ -1,0 +1,11 @@
+<main class="min-h-screen bg-superficie-fondo text-marca-negro-pantera p-6">
+  <h1 class="text-3xl font-bold text-marca-violeta-impulso">GymFlow</h1>
+
+  <div class="mt-6 flex flex-wrap gap-4">
+    <app-boto>Reserva</app-boto>
+    <app-boto variant="secondary">Veure calendari</app-boto>
+    <app-boto [disabled]="true">Classe plena</app-boto>
+  </div>
+</main>
+
+<router-outlet />

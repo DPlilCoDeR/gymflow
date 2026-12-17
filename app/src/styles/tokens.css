@@ -1,0 +1,16 @@
+/* Generado automáticamente desde docs/disseny/tokens.json — no editar a mano */
+@theme {
+  --color-superficie-blanco: #FFFFFF;
+  --color-superficie-fondo: #F5F2F9;
+  --color-superficie-lavanda-suave: #EBE2FF;
+  --color-marca-negro-pantera: #13141C;
+  --color-marca-luz-ultravioleta: #B69CFF;
+  --color-marca-violeta-impulso: #5729B8;
+  --color-texto-sobre-fondo-oscuro: #EDE7FB;
+  --color-texto-secundario: #54515F;
+  --color-borde-sutil: #D8D0E2;
+  --color-borde-control: #6C647A;
+  --color-estado-exito: #206A47;
+  --color-estado-aviso: #895600;
+  --color-estado-error: #A52D2D;
+}
